@@ -1,6 +1,15 @@
-# CORA
+<div align="center">
+  <h1>CORA</h1>
+  <p><strong>Code and public datasets for the retrieval experiments in Sections 4.1–4.5 and the corresponding appendix analyses.</strong></p>
 
-Code for the retrieval experiments in Sections 4.1–4.5 and the corresponding appendix analyses.
+<p>
+  <a href="https://huggingface.co/datasets/msnowchanj/CORA"><img alt="CORA dataset on Hugging Face" src="https://img.shields.io/badge/CORA-Dataset-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black"></a>
+  <a href="https://huggingface.co/datasets/msnowchanj/cora_wodiv_rebuttal"><img alt="CORA without diversification on Hugging Face" src="https://img.shields.io/badge/CORA-No%20Diversification-34495E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white"></a>
+</p>
+
+<p><sub>Main CORA release · Queries without diversification for Appendix A.7</sub></p>
+
+</div>
 
 ## Quickstart
 
@@ -27,7 +36,7 @@ uv run python scripts/section_4_5.py
 
 ## Appendix analyses
 
-Appendix A.7 uses the original UIQ queries and CORA queries generated without diversification. Place the Parquet files from `msnowchanj/uiq_rebuttal` and `msnowchanj/cora_wodiv_rebuttal` under `data/query_sets/uiq/data/` and `data/query_sets/cora_wodiv/data/`, respectively. Appendix A.4–A.6 also require a local copy of `sentence-transformers/all-MiniLM-L6-v2` at `models/all-MiniLM-L6-v2`.
+Appendix A.7 uses the original UIQ queries and CORA queries generated without diversification. Place the Parquet files from `msnowchanj/uiq_rebuttal` and [`msnowchanj/cora_wodiv_rebuttal`](https://huggingface.co/datasets/msnowchanj/cora_wodiv_rebuttal) under `data/query_sets/uiq/data/` and `data/query_sets/cora_wodiv/data/`, respectively. Appendix A.4–A.6 also require a local copy of `sentence-transformers/all-MiniLM-L6-v2` at `models/all-MiniLM-L6-v2`.
 
 ```bash
 uv run python scripts/appendix_a_7.py
