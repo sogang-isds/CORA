@@ -4,11 +4,12 @@ Code for the retrieval experiments in Sections 4.1–4.5 and the corresponding a
 
 ## Quickstart
 
-Install the Python dependencies with `uv sync`. Download the [CORA dataset](https://huggingface.co/datasets/msnowchanj/CORA) and the model repositories and checkpoints separately. Set the local model paths in `config.yaml`.
+Download the [CORA dataset](https://huggingface.co/datasets/msnowchanj/CORA) and the model repositories and checkpoints separately. Set the local model paths in `config.yaml`.
 
 The evaluation expects the test split as `data/cora/test/eq_by_clip.jsonl`, with audio files under `data/cora/test/audio/`. Each JSONL row must contain `dataset`, `audio_id`, `source_caption`, and `generated_queries` with `key_phrase`, `statement`, `question`, `command`, and `indirect`. The included `scripts/setup_cora_test_split.py` can convert the Hugging Face test split into this layout.
 
 ```bash
+uv sync
 uv run python scripts/section_4_1.py
 uv run python scripts/section_4_1_embeddings.py --device cuda:0
 uv run python scripts/section_4_2.py
