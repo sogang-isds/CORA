@@ -1,7 +1,6 @@
 <div align="center">
   <h1>CORA</h1>
-  <p><strong>Code and public datasets for the retrieval experiments in Sections 4.1–4.5 and the corresponding appendix analyses.</strong></p>
-
+  
 <p>
   <a href="https://huggingface.co/datasets/msnowchanj/CORA"><img alt="CORA dataset on Hugging Face" src="https://img.shields.io/badge/CORA-Dataset-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black"></a>
   <a href="https://huggingface.co/datasets/msnowchanj/cora_wodiv_rebuttal"><img alt="CORA without diversification on Hugging Face" src="https://img.shields.io/badge/CORA-No%20Diversification-34495E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white"></a>
