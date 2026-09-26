@@ -33,11 +33,11 @@ def make_features(row: tuple, interactions: tuple[str, ...]) -> dict[str, str]:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--input", type=Path, default=ROOT / "results/section_4_2/pairwise_long.csv")
+    parser.add_argument("--input", type=Path, default=ROOT / "results/candidate_pool_evaluation/pairwise_long.csv")
     parser.add_argument("--pool", choices=("global", "local"), default="global")
     parser.add_argument("--folds", type=int, default=5)
     parser.add_argument("--alpha", type=float, default=1.0)
-    parser.add_argument("--output-dir", type=Path, default=ROOT / "results/appendix_e")
+    parser.add_argument("--output-dir", type=Path, default=ROOT / "results/rankdrop_interactions")
     args = parser.parse_args()
 
     frame = pd.read_csv(args.input)

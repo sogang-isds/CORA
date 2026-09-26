@@ -22,7 +22,7 @@ DEFAULT_EQ_JSONL = REPO_ROOT / "data" / "cora" / "test" / "eq_by_clip.jsonl"
 DEFAULT_AUDIO_DIR = REPO_ROOT / "data" / "cora" / "test" / "audio"
 DEFAULT_BASE_CACHE = REPO_ROOT / "results" / "eq_renew" / "vanilla_multiclap_eq_embedding_cache"
 DEFAULT_SOURCE_CACHE = REPO_ROOT / "results" / "eq_renew" / "single_model_invariance_embedding_cache"
-DEFAULT_OUT_ROOT = REPO_ROOT / "results" / "sections"
+DEFAULT_OUT_ROOT = REPO_ROOT / "results"
 
 
 def load_released_module(stem: str):

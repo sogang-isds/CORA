@@ -11,7 +11,7 @@ def main() -> None:
     subprocess.run(
         [
             sys.executable,
-            str(ROOT / "scripts/paper/embed_same_pool_queries.py"),
+            str(ROOT / "scripts/experiments/embed_same_pool_queries.py"),
             "--filtered-jsonl",
             str(FILTERED),
         ],
@@ -21,11 +21,11 @@ def main() -> None:
     subprocess.run(
         [
             sys.executable,
-            str(ROOT / "scripts/paper/same_pool_comparison.py"),
+            str(ROOT / "scripts/experiments/same_pool_comparison.py"),
             "--filtered-jsonl",
             str(FILTERED),
             "--output-dir",
-            str(ROOT / "results/appendix_a_7"),
+            str(ROOT / "results/query_set_comparison"),
             *sys.argv[1:],
         ],
         cwd=ROOT,

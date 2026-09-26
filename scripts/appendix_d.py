@@ -1,6 +1,0 @@
-from paper.dispatch import run
-import sys
-
-
-if __name__ == "__main__":
-    run("scripts/paper/candidate_pool_metrics.py", "appendix_d", sys.argv[1:], filtered=True)

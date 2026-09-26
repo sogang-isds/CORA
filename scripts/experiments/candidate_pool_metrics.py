@@ -116,7 +116,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--eq-jsonl", type=Path, default=DEFAULT_EQ_JSONL)
     parser.add_argument("--base-cache-dir", type=Path, default=DEFAULT_BASE_CACHE)
     parser.add_argument("--source-cache-dir", type=Path, default=DEFAULT_SOURCE_CACHE)
-    parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUT_ROOT / "section_4_3_1")
+    parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUT_ROOT / "candidate_pool_evaluation")
     parser.add_argument("--models", nargs="+", default=list(MODELS))
     return parser.parse_args()
 

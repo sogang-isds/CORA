@@ -68,7 +68,7 @@ def main() -> None:
     parser.add_argument("--batch-size", type=int, default=64)
     parser.add_argument("--items-per-dataset", type=int, default=100)
     parser.add_argument("--seed", type=int, default=42)
-    parser.add_argument("--output-dir", type=Path, default=ROOT / "results/appendix_a_4")
+    parser.add_argument("--output-dir", type=Path, default=ROOT / "results/query_diversity")
     args = parser.parse_args()
     if not args.encoder.is_dir():
         raise FileNotFoundError(args.encoder)
